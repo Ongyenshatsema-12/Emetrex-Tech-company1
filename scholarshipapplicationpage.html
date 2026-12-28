@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap">
+  <link rel="stylesheet" href="2style.css">
+  <title>Scholarship Application</title>
+</head>
+<body>
+  <div class="info-box">
+    <h3>Emetrex Tech Company</h3>
+    <h2>Scholarship Application</h2>
+
+    <form class="boxes">
+      <label for="fullname">Full Name</label>
+      <div class="field">
+        <input type="text" name="fullname" id="fullname" required>
+      </div>
+
+      <label for="email">Email</label>
+      <div class="field">
+        <input type="email" name="email" id="email" required>
+      </div>
+
+      <label for="phone">Phone Number</label>
+      <div class="field">
+        <input type="tel" name="phone" id="phone" required>
+      </div>
+
+      <label for="state">State and LGA</label>
+      <div class="field">
+        <input type="text" name="state" id="state" required>
+      </div>
+
+      <label for="education">Education Level</label>
+      <div class="field">
+        <input type="text" name="education" id="education" required>
+      </div>
+
+      <label for="course">Course Chosen</label>
+      <div class="field">
+        <input type="text" name="course" id="course" required>
+      </div>
+
+      <label for="laptop">Do you have a laptop?</label>
+      <div class="field">
+        <select name="laptop" id="laptop" required>
+          <option value="">Choose an answer</option>
+          <option>Yes</option>
+          <option>No</option>
+        </select>
+      </div>
+
+      <label for="need">Why do you need this scholarship?</label>
+      <div class="field">
+        <textarea name="need" id="need" rows="4" required></textarea>
+      </div>
+
+      <label for="goal">How will you use the skill?</label>
+      <div class="field">
+        <textarea name="goal" id="goal" rows="4" required></textarea>
+      </div>
+
+      <button type="submit">Apply for Scholarship</button>
+    </form>
+  </div>
+</body>
+</html>
